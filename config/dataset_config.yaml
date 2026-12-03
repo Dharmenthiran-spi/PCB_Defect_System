@@ -1,0 +1,57 @@
+# Dataset & Project Configuration for PCB Defect Detection (AOI)
+
+project:
+  name: Yolo_PCB_Inspection
+  root_dir: D:/Yolo_PCB_Inspection
+  reference_project: D:/Yolo_Food_Inspection
+
+classes:
+  0: Missing Hole
+  1: Mouse Bite
+  2: Open Circuit
+  3: Short
+  4: Spur
+  5: Spurious Copper
+
+# Kaggle akhatova/pcb-defects (Pascal VOC XML) class names -> YOLO class IDs (0..5)
+voc_class_mapping:
+  missing_hole: 0
+  mouse_bite: 1
+  open_circuit: 2
+  short: 3
+  spur: 4
+  spurious_copper: 5
+
+sources:
+  pcb_defects:
+    name: PCB Defects (akhatova/pcb-defects)
+    url: https://www.kaggle.com/datasets/akhatova/pcb-defects
+    archive_url: https://www.kaggle.com/api/v1/datasets/download/akhatova/pcb-defects
+    license: Kaggle Dataset (See source page)
+    archive_filename: pcb-defects.zip
+    raw_subdir: PCB_DATASET
+
+splits:
+  train: 0.80
+  val: 0.10
+  test: 0.10
+  seed: 42
+  group_by_design_or_group: true
+
+paths:
+  raw_dir: D:/Yolo_PCB_Inspection/DataSet/RawData/Version1
+  processed_dir: D:/Yolo_PCB_Inspection/DataSet/Processed/Version1
+  yolo_dir: D:/Yolo_PCB_Inspection/DataSet/Version1 Used Data
+  dataset_yaml: D:/Yolo_PCB_Inspection/DataSet/Version1 Used Data/dataset.yaml
+  statistics_json: D:/Yolo_PCB_Inspection/DataSet/Version1 Used Data/dataset_statistics.json
+  download_log: D:/Yolo_PCB_Inspection/DataSet/RawData/Version1/download_log.json
+  models_pretrained_dir: D:/Yolo_PCB_Inspection/Models/Pretrained
+  models_trained_dir: D:/Yolo_PCB_Inspection/Models/PCB Detection/Version1
+  runs_dir: D:/Yolo_PCB_Inspection/runs
+
+training_defaults:
+  model: yolo11n.pt
+  imgsz: 640
+  epochs: 100
+  batch: 16
+  patience: 20

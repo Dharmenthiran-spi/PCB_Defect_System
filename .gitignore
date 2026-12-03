@@ -1,0 +1,44 @@
+# Python bytecode & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Temporary training/validation run logs
+runs/train/
+runs/validation/
+wandb/
+
+# OS & Editor artifacts
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Caches, archives & partial downloads
+.cache/
+*.lock
+*.metadata
+*.zip
+*.part
+
+# Ignore large raw and intermediate processed datasets (reproducible via Converting Code Files/Version1/)
+DataSet/RawData/
+DataSet/Processed/
+
+# Keep download log metadata, used dataset, models, and visual samples
+!DataSet/RawData/Version1/download_log.json
+!DataSet/Version1 Used Data/**
+!Models/**
+!*.pt
+!*.pth
+!*.onnx
+

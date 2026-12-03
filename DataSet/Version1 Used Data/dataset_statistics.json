@@ -1,0 +1,128 @@
+{
+  "dataset_path": "D:\\Yolo_PCB_Inspection\\DataSet\\Version1 Used Data",
+  "total_images": 693,
+  "total_annotations": 2953,
+  "images_per_split": {
+    "train": 572,
+    "val": 60,
+    "test": 61
+  },
+  "annotations_per_split": {
+    "train": 2387,
+    "val": 259,
+    "test": 307
+  },
+  "resolutions": {
+    "3034x1586": 120,
+    "3056x2464": 120,
+    "2904x1921": 60,
+    "2759x2154": 60,
+    "2775x2159": 60,
+    "2240x2016": 32,
+    "2282x2248": 60,
+    "2529x2530": 60,
+    "2544x2156": 60,
+    "2868x2316": 61
+  },
+  "class_distribution": {
+    "Missing Hole": {
+      "class_id": 0,
+      "count": 497,
+      "percentage": 16.83,
+      "per_split": {
+        "train": 400,
+        "val": 46,
+        "test": 51
+      }
+    },
+    "Mouse Bite": {
+      "class_id": 1,
+      "count": 492,
+      "percentage": 16.66,
+      "per_split": {
+        "train": 389,
+        "val": 51,
+        "test": 52
+      }
+    },
+    "Open Circuit": {
+      "class_id": 2,
+      "count": 482,
+      "percentage": 16.32,
+      "per_split": {
+        "train": 400,
+        "val": 32,
+        "test": 50
+      }
+    },
+    "Short": {
+      "class_id": 3,
+      "count": 491,
+      "percentage": 16.63,
+      "per_split": {
+        "train": 406,
+        "val": 30,
+        "test": 55
+      }
+    },
+    "Spur": {
+      "class_id": 4,
+      "count": 488,
+      "percentage": 16.53,
+      "per_split": {
+        "train": 389,
+        "val": 50,
+        "test": 49
+      }
+    },
+    "Spurious Copper": {
+      "class_id": 5,
+      "count": 503,
+      "percentage": 17.03,
+      "per_split": {
+        "train": 403,
+        "val": 50,
+        "test": 50
+      }
+    }
+  },
+  "class_imbalance": {
+    "max_class_count": 503,
+    "min_class_count": 482,
+    "max_to_min_ratio": 1.044
+  },
+  "quality_checks": {
+    "corrupted_images_count": 0,
+    "corrupted_images": [],
+    "duplicate_images_count": 0,
+    "duplicate_images": [],
+    "missing_labels_count": 0,
+    "missing_labels": [],
+    "orphan_labels_count": 0,
+    "orphan_labels": [],
+    "empty_labels_count": 0,
+    "empty_labels": [],
+    "invalid_boxes_count": 0,
+    "invalid_boxes": [],
+    "group_leakage_count": 0,
+    "group_leakage": []
+  },
+  "groups_per_split": {
+    "train": [
+      "board01",
+      "board04",
+      "board07",
+      "board08",
+      "board09",
+      "board10",
+      "board11",
+      "board12"
+    ],
+    "val": [
+      "board05"
+    ],
+    "test": [
+      "board06"
+    ]
+  }
+}

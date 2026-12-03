@@ -1,0 +1,37 @@
+{
+  "assignment_by_group": {
+    "board01": "train",
+    "board04": "train",
+    "board05": "val",
+    "board06": "test",
+    "board07": "train",
+    "board08": "train",
+    "board09": "train",
+    "board10": "train",
+    "board11": "train",
+    "board12": "train"
+  },
+  "counts": {
+    "train": 572,
+    "val": 60,
+    "test": 61
+  },
+  "groups_per_split": {
+    "train": [
+      "board01",
+      "board04",
+      "board07",
+      "board08",
+      "board09",
+      "board10",
+      "board11",
+      "board12"
+    ],
+    "val": [
+      "board05"
+    ],
+    "test": [
+      "board06"
+    ]
+  }
+}
