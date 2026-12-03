@@ -14,8 +14,10 @@ Converting Code Files/
     ├── extract_dataset.py       # Extracts archive into DataSet/RawData/Version1/DeepPCB
     ├── convert_annotations.py   # Converts DeepPCB annotations to YOLO format -> DataSet/Processed/Version1/
     ├── split_dataset.py         # Group-aware 80/10/10 split -> DataSet/Version1 Used Data/
-    ├── validate_dataset.py      # Validates dataset & writes dataset_statistics.json
-    └── visualize_annotations.py # Renders ground-truth bounding box samples -> runs/detect/visual_samples/
+    ├── validate_dataset.py          # Validates dataset & writes dataset_statistics.json
+    ├── visualize_annotations.py     # Renders ground-truth bounding box samples -> runs/detect/visual_samples/
+    ├── train_pcb_detection_v1.py    # Trains YOLO11n on Version1 Used Data -> Models/PCB Detection/Version1/
+    └── inference_pcb_detection_v1.py # Runs inference on a PCB image using Version1 best weights
 ```
 
 ---
